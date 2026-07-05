@@ -1,0 +1,11 @@
+id,area,status,priority,date,closed_date
+1,Chennai,Open,High,2026-05-01,
+2,Vellore,Closed,Low,2026-04-25,2026-04-28
+3,Salem,Pending,Medium,2026-05-03,
+4,Chennai,Closed,High,2026-04-20,2026-04-24
+5,Madurai,Open,Low,2026-05-05,
+6,Coimbatore,Closed,Medium,2026-04-15,2026-04-18
+7,Trichy,Pending,High,2026-05-02,
+8,Vellore,Closed,Low,2026-04-10,2026-04-11
+9,Salem,Open,Medium,2026-05-04,
+10,Chennai,Closed,High,2026-04-01,2026-04-05
